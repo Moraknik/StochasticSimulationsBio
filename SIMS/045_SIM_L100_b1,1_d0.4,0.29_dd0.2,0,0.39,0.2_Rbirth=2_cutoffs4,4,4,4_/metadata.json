@@ -1,0 +1,46 @@
+{
+  "schema": "sbdpp-sim/1.0",
+  "config": {
+    "M": 2,
+    "areaLen": [
+      100.0,
+      100.0
+    ],
+    "cellCount": [
+      75,
+      75
+    ],
+    "isPeriodic": true,
+    "birthRates": [
+      1,
+      1
+    ],
+    "deathRates": [
+      0.4,
+      0.29
+    ],
+    "ddMatrix": [
+      0.2,
+      0.0,
+      0.39,
+      0.2
+    ],
+    "R_birth": 2,
+    "cutoffs": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "seed": 123,
+    "rtimeLimit": 360
+  },
+  "stopped": true,
+  "reason": "stabilization",
+  "t_stop": 31,
+  "rho_change": 0.0,
+  "pops": [
+    2777,
+    96377
+  ]
+}
